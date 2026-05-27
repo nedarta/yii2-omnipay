@@ -1,0 +1,46 @@
+{
+    "name": "nedarta/yii2-omnipay",
+    "description": "An elegant Omnipay payment processing extension for the Yii 2 framework.",
+    "type": "yii2-extension",
+    "keywords": ["yii2", "extension", "payment", "omnipay", "stripe", "paypal"],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Edgars Karlsons",
+            "email": "edgars@nedarta.com"
+        }
+    ],
+    "repositories": [
+        {
+            "type": "composer",
+            "url": "https://asset-packagist.org"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "yiisoft/yii2": "~2.0.0",
+        "omnipay/common": "^3.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "nedarta\\omnipay\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "nedarta\\omnipay\\tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "allow-plugins": {
+            "yiisoft/yii2-composer": true,
+            "php-http/discovery": true
+        }
+    }
+}
